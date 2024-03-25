@@ -1,6 +1,10 @@
 Welcome to the CPS-Demo wiki!
 
+## Work plan and existing R&D
+
+* Work plan and existing R&D
+
 ## Log
 
-* 2024.03.24 - Forking of https://github.com/NFDI4Culture/catalogue-003 works; local Windows 11 VSCode Quarto rendering works; installed Tinytex locally for rendering.
+* 2024.03.22 - Forking of https://github.com/NFDI4Culture/catalogue-003 works; local Windows 11 VSCode Quarto rendering works; installed Tinytex locally for rendering.
 
