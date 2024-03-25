@@ -2,7 +2,7 @@ Welcome to the CPS-Demo wiki!
 
 ## Work plan and existing R&D
 
-* Work plan and existing R&D
+* [Work-plan-and-existing-R&D](Work-plan-and-existing-R&D)
 
 ## Log
 
