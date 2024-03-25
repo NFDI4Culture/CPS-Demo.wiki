@@ -105,9 +105,9 @@ Class Guide: FSCI 2023's E08 Publishing from Collections Using Linked Open Data 
 
 Automating Exhibition Catalogue Creation - A Guide. 2023-03-28 v1.1
 
-OpenKnowledge23: https://de.wikiversity.org/wiki/OpenKnowledge23
-
 [https://nfdi4culture.github.io/automating-exhibition-catalogue-creation-guide/](https://nfdi4culture.github.io/automating-exhibition-catalogue-creation-guide/)
+
+OpenKnowledge23 class: https://de.wikiversity.org/wiki/OpenKnowledge23
 
 ## Tech stack
 
