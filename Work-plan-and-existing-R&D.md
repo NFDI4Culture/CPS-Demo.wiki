@@ -1,3 +1,5 @@
+## Work plan
+
 ### Goal
 * Demonstrate the use of Computational Publishing (Jupyter Notebooks) for publishing from heritage cultural collections using Wikidata and Wikibase, and Linked Open Data: The example is an exhibition catalogue.
 
@@ -18,7 +20,7 @@
 * Show multi-format outputting
 * Show a data analysis featured Jupyter Notebook
 
-### Work plan
+### Tasks
 * Make the four Jupyter Notebooks
  * Copyright Page (Impressum) - this needs expanding to get more fields
  * Essay - how to collect an HTMlL doc based on a search and the DOM
@@ -52,11 +54,11 @@ Prototypes were made between the end of 2022 and August 2023 in cooperation with
 Related prototypes have continued with the #semanticClimate project, but currently these are not immediately relevant to the demo as they relate to corpora text retrieval, TDM, semantic annotation, automated literature reviews, knowledge graphs, and ML/NLP.
 Below is a sample of prototypes and class guides.
 
-## Prototype Notebooks
+### Prototype Notebooks
 
 (Nov 2022 onwards)
 
-### Teaching Quarto and Wikidata
+#### Teaching Quarto and Wikidata
 
 Template for use in class teaching use of Quarto and Wikidata, Sept 28 2023 *(This example is used as the basis for the CPS demo)*
 
@@ -65,7 +67,7 @@ Template for use in class teaching use of Quarto and Wikidata, Sept 28 2023 *(Th
 * Outputs: Web, PDF, ePub, DOCX
 * Tech stack: Quarto, Jupyter Notebooks, Python, SPARQL query, VSCode, GitHub, GitHub Pages, Wikidata, Thoth.pub API, Zenodo.
 
-### Computational Publishing for Collections
+#### Computational Publishing for Collections
 
 Computational Publication: Computational Publishing for Collections - ADA CP Prototype #1 - Nov 22
 
@@ -74,7 +76,7 @@ Repo URL: [https://github.com/NFDI4Culture/cp4c/](https://github.com/NFDI4Cultur
 Notebooks: Image from linked open data API (Wikidata); Linked open data query from SPARQL (wikibase); 3D model with annotations (Wikibase, Semantic Kompakt); QR Code generation; Embedded video (TIB AV Portal iframe); Query ORCID for works authored by a person; Linked open data API testing (Wikibase).
 Outputs: Web, PDF, ePub, DOCX
 
-### ScholarLed - Open Access Presses catalogue 
+#### ScholarLed - Open Access Presses catalogue 
 
 ScholarLed - Open Access Presses catalogue: An OA publisher groups book catalogue
 
@@ -83,7 +85,7 @@ The variation here was to have a CI process generate a new website one a day. Th
 
 [https://github.com/SimonXIX/scholarled_catalogue](https://github.com/SimonXIX/scholarled_catalogue)
 
-### Notebook Library
+#### Notebook Library
 
 Notebook Library (July 2023)
 
@@ -93,15 +95,15 @@ Test benchmark Notebooks for use in classes and for demonstration purposes.
 * Painting Notebook - Retrieves painting images and data from Wikidata:  [https://github.com/NFDI4Culture/ada-painting-notebook](https://github.com/NFDI4Culture/ada-painting-notebook)
 * Quart benchmark Notebook - this is to test that Quarto functions in VSCode: [https://github.com/NFDI4Culture/ada-benchmark-notebook](https://github.com/NFDI4Culture/ada-benchmark-notebook)
 
-## Guides and classes
+### Guides and classes
 
-### FSCI 2023: Publishing from Collections
+#### FSCI 2023: Publishing from Collections
 
 Class Guide: FSCI 2023's E08 Publishing from Collections Using Linked Open Data Source and Computational Publishing Pipelines. 2023-07-28 v1.1
 
 [https://nfdi4culture.github.io/FSCI-Class-Publishing-from-Collections/](https://nfdi4culture.github.io/FSCI-Class-Publishing-from-Collections/)
 
-### OpenKnowledge23: Automating Exhibition Catalogue Creation
+#### OpenKnowledge23: Automating Exhibition Catalogue Creation
 
 Automating Exhibition Catalogue Creation - A Guide. 2023-03-28 v1.1
 
