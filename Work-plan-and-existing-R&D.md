@@ -74,7 +74,7 @@ Repo URL: [https://github.com/NFDI4Culture/cp4c/](https://github.com/NFDI4Cultur
 Notebooks: Image from linked open data API (Wikidata); Linked open data query from SPARQL (wikibase); 3D model with annotations (Wikibase, Semantic Kompakt); QR Code generation; Embedded video (TIB AV Portal iframe); Query ORCID for works authored by a person; Linked open data API testing (Wikibase).
 Outputs: Web, PDF, ePub, DOCX
 
-## ScholarLed - Open Access Presses catalogue 
+### ScholarLed - Open Access Presses catalogue 
 
 ScholarLed - Open Access Presses catalogue: An OA publisher groups book catalogue
 
@@ -83,7 +83,7 @@ The variation here was to have a CI process generate a new website one a day. Th
 
 [https://github.com/SimonXIX/scholarled_catalogue](https://github.com/SimonXIX/scholarled_catalogue)
 
-## Notebook Library
+### Notebook Library
 
 Notebook Library (July 2023)
 
