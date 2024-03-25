@@ -101,13 +101,14 @@ Class Guide: FSCI 2023's E08 Publishing from Collections Using Linked Open Data 
 
 [https://nfdi4culture.github.io/FSCI-Class-Publishing-from-Collections/](https://nfdi4culture.github.io/FSCI-Class-Publishing-from-Collections/)
 
-### Automating Exhibition Catalogue Creation
+### OpenKnowledge23: Automating Exhibition Catalogue Creation
 
 Automating Exhibition Catalogue Creation - A Guide. 2023-03-28 v1.1
+
+OpenKnowledge23: https://de.wikiversity.org/wiki/OpenKnowledge23
 
 [https://nfdi4culture.github.io/automating-exhibition-catalogue-creation-guide/](https://nfdi4culture.github.io/automating-exhibition-catalogue-creation-guide/)
 
 ## Tech stack
 
 Objective is to have a tech stack that is open-source, adheres to digital sovereignty guidelines, and is ethically inline with democratic values, UN Charter of Human Rights, and Open Science principles, practice, and values (UNESCO).
-
