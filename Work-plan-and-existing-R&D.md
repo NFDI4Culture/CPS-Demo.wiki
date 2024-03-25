@@ -107,5 +107,7 @@ Automating Exhibition Catalogue Creation - A Guide. 2023-03-28 v1.1
 
 [https://nfdi4culture.github.io/automating-exhibition-catalogue-creation-guide/](https://nfdi4culture.github.io/automating-exhibition-catalogue-creation-guide/)
 
-## Tech stackObjective is to have a tech stack that is open-source, adheres to digital sovereignty guidelines, and is ethically inline with democratic values, UN Charter of Human Rights, and Open Science principles, practice, and values (UNESCO).
+## Tech stack
+
+Objective is to have a tech stack that is open-source, adheres to digital sovereignty guidelines, and is ethically inline with democratic values, UN Charter of Human Rights, and Open Science principles, practice, and values (UNESCO).
 
