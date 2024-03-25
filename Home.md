@@ -7,5 +7,5 @@ Welcome to the CPS-Demo wiki!
 ## Log
 
 * 2024.03.22 - Forking of https://github.com/NFDI4Culture/catalogue-003 works; local Windows 11 VSCode Quarto rendering works; installed Tinytex locally for rendering.
-* 2024.03.25 - Project description and wok plan online; Message OSL team about tasks 
+* 2024.03.25 - Project description and wok plan online; Message OSL team about tasks https://github.com/orgs/NFDI4Culture/projects/1
 
